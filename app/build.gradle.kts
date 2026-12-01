@@ -12,7 +12,7 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0.0"
-        buildConfigField("String", "AI_BACKEND_URL", "\"\"\"")
+        buildConfigField("String", "AI_BACKEND_URL", "\"\"")
     }
     buildFeatures { compose = true; buildConfig = true }
     compileOptions {
